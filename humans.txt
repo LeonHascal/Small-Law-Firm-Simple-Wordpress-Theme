@@ -1,0 +1,11 @@
+/* TEAM */
+Site: JBCLaw Flexible Theme v2.0
+URL: https://jbclaw.us
+Contact: jbc@jbclawoffice.com
+
+/* SITE */
+Last update: 2026-12-29
+Standards: HTML5, CSS3, WCAG 2.1 AA, Schema.org JSON-LD
+Software: WordPress
+Components: Customizer Palettes, Google Fonts, Live Search, Static HTML/CSS Page Mode
+Language: English

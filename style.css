@@ -1,0 +1,17 @@
+/*
+Theme Name: JBCLaw Flexible Theme
+Theme URI: https://jbclaw.us
+Author: JBCLaw
+Author URI: https://jbclaw.us
+Description: Accessible, responsive WordPress theme with light/dark color palettes, custom color controls, Google Fonts pairings, configurable header/footer layouts, sticky header, live search, breadcrumbs, per-page Static HTML/CSS mode, AI-crawler-blocking robots.txt, humans.txt, favicons, and Google Search structured data.
+Version: 2.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: jbclaw-theme
+Tags: custom-colors, custom-logo, custom-menu, custom-header, editor-style, featured-images, footer-widgets, full-width-template, sticky-post, theme-options, accessibility-ready, translation-ready
+*/
+
+/* Primary styles are loaded from assets/css/theme.css via functions.php. */

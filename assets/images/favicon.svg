@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Site Icon">
+  <rect width="64" height="64" rx="14" fill="#1b365d"/>
+  <rect x="8" y="8" width="48" height="48" rx="9" fill="none" stroke="#d4af37" stroke-width="2.5"/>
+  <path d="M22 19h20v4h-8v19c0 3.9-2.8 6.5-7 6.5-2.6 0-4.9-.9-6.2-2.2l2.1-3.3c1 .9 2.3 1.4 3.6 1.4 1.9 0 3.1-1.1 3.1-3.2V23H22v-4z" fill="#ffffff"/>
+</svg>
